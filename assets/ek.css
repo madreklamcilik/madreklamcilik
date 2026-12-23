@@ -1,0 +1,15 @@
+:root{--bg:#0a0a0a;--silver:#e0e0e0;--accent:#ff3c00;--paper:#e1e3e2;--ink:#111;--muted:#a3a3a3;--pad:clamp(1.25rem,5vw,4rem)}
+.wa{position:fixed;right:max(1rem,env(safe-area-inset-right));bottom:max(1rem,env(safe-area-inset-bottom));z-index:60;background:#e0e0e0;color:#0a0a0a;font:600 1rem/1 'Bodoni Moda',Georgia,serif;padding:1rem 1.25rem;text-decoration:none;box-shadow:0 6px 24px rgba(0,0,0,.45)}
+.wa[hidden]{display:none}.wa:hover{background:var(--accent)}
+@media(max-width:700px){header.top{position:absolute}}
+.teklif h2{margin-bottom:1rem}
+.teklif-acik{max-width:56ch;margin:0 0 2.5rem;font-size:1.15rem}
+.teklif form{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem 2rem;max-width:900px}
+.teklif label{display:grid;gap:.5rem;font-size:1rem}.teklif .genis,.teklif button,.teklif-diger{grid-column:1/-1}
+.teklif input,.teklif select,.teklif textarea{font:inherit;font-size:1.1rem;color:var(--ink);background:#fff;border:1px solid #6d706f;border-radius:0;padding:.8rem;width:100%;min-width:0}
+.teklif input::placeholder,.teklif textarea::placeholder{color:#5f6362}
+.teklif button{justify-self:start;font:600 1.15rem/1 'Bodoni Moda',Georgia,serif;background:var(--ink);color:#fff;border:0;padding:1.1rem 1.8rem;cursor:pointer}.teklif button:hover{background:#b52a00}
+.teklif :focus-visible{outline-color:#b52a00}.teklif-diger{margin:0}
+.svc h3 a{text-decoration:none}.svc h3 a:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px}
+.film{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,380px);gap:2rem 5rem;align-items:center}.film h2{margin-bottom:1.5rem}.film p{max-width:46ch;margin:0;color:var(--muted);font-size:1.15rem}.film video{width:100%;aspect-ratio:9/16;background:#161616;display:block}
+@media(max-width:800px){.teklif form,.film{grid-template-columns:1fr}}
