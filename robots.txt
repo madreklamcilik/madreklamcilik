@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://madreklamcilik.github.io/madreklamcilik/sitemap.xml
